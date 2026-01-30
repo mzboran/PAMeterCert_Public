@@ -1,0 +1,75 @@
+# PAMeterCert.com
+
+A public transparency project documenting parking meter certification compliance across Pennsylvania.
+
+## Overview
+
+Pennsylvania law (3 Pa.C.S. § 4112(b.2)) requires parking meters to be inspected every five years by a Certified Parking Meter Inspector (CPMI). Many locations across Pennsylvania write tickets from meters that have never been properly certified.
+
+PAMeterCert.com exists to fill the transparency gap through systematic public records requests, making it easy for citizens to verify whether parking enforcement is lawful.
+
+## The Problem
+
+- The state no longer maintains centralized oversight of meter certifications
+- Owners must ensure inspections happen, but there's no specification of what documentation they must keep
+- Citizens have no easy way to verify if a meter is legally certified before paying a ticket
+- Thousands of Pennsylvanians may be paying tickets they shouldn't have to pay
+
+## The Solution
+
+This site provides a searchable database of parking meter certification status across Pennsylvania, built through:
+- Right-to-Know Law requests to municipalities and private entities
+- Verification with PA Department of Agriculture Bureau of Ride & Measurement Standards
+- Documentation of compliance issues and institutional responses
+
+## Project Status
+
+**Current Status:** 🟡 In Development  
+**Expected Launch:** January 2025  
+**Coverage:** Western PA (expanding statewide)
+
+## Features
+
+- Searchable location database with certification status
+- Documentation of public records requests and responses
+- Educational resources about Pennsylvania parking meter law
+- Support mechanisms (merchandise, donations) to fund ongoing research
+
+## Tech Stack
+
+- **Frontend:** Vanilla JavaScript (single-page application)
+- **Hosting:** Netlify
+- **Email:** Proton Mail (custom domain)
+- **Merchandise:** Printify Pop-Up Store
+- **Version Control:** Git/GitHub
+
+## Project Goals
+
+1. **Transparency:** Make parking meter certification status publicly accessible
+2. **Accountability:** Document institutional non-compliance and responses
+3. **Education:** Inform citizens about their rights under PA law
+4. **Scalability:** Build a model that can expand statewide and beyond
+
+## Legal Framework
+
+This project operates under:
+- Pennsylvania Right-to-Know Law (65 P.S. §§ 67.101-3104)
+- PA Consolidated Weights and Measures Act (3 Pa.C.S. §§ 4101-4194)
+- PA Department of Agriculture Order on CPMI Training and Certification
+
+## Contributing
+
+This is currently a solo project. If you're interested in similar work in other states or want to report certification issues in your location, contact us at contact@pametercert.com.
+
+## Disclaimer
+
+This site provides information based on public records requests and is for educational purposes only. We are not attorneys and do not provide legal advice. Consult with a qualified attorney if you wish to challenge a parking ticket.
+
+## Contact
+
+**Email:** contact@pametercert.com  
+**Website:** https://pametercert.com
+
+---
+
+*Building transparency in parking enforcement, one meter at a time.*
